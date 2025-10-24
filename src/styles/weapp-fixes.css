@@ -1,0 +1,35 @@
+/* 微信小程序专用样式修复 */
+
+/* 修复图片和文本显示问题 */
+.weapp-image-fix {
+  display: inline-block !important;
+  width: auto !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+}
+
+.weapp-text-fix {
+  display: block !important;
+  font-size: inherit !important;
+  color: inherit !important;
+  line-height: inherit !important;
+}
+
+/* 修复flex布局问题 */
+.weapp-flex-fix {
+  display: flex !important;
+  flex-shrink: 0 !important;
+}
+
+/* 修复头像问题 */
+.weapp-avatar-fix {
+  width: 48rpx !important;
+  height: 48rpx !important;
+  min-width: 48rpx !important;
+  min-height: 48rpx !important;
+  max-width: 48rpx !important;
+  max-height: 48rpx !important;
+  border-radius: 50% !important;
+  display: inline-block !important;
+}

@@ -1,0 +1,20 @@
+/* 微信小程序全局样式重置 */
+page {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 基础文本样式重置 */
+text, view, image {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 图片默认样式 */
+image {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+}

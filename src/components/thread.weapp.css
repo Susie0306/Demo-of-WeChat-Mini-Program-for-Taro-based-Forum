@@ -1,0 +1,249 @@
+/* 微信小程序专用样式 - 只在微信小程序中生效 */
+
+/* 微信小程序全局样式重置 */
+page {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 基础文本样式重置 */
+text, view, image {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 图片默认样式 */
+image {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 修复图片和文本显示问题 */
+.weapp-image-fix {
+  display: inline-block !important;
+  width: auto !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+}
+
+.weapp-text-fix {
+  display: block !important;
+  font-size: inherit !important;
+  color: inherit !important;
+  line-height: inherit !important;
+}
+
+/* 修复flex布局问题 */
+.weapp-flex-fix {
+  display: flex !important;
+  flex-shrink: 0 !important;
+}
+
+/* 修复头像问题 */
+.weapp-avatar-fix {
+  width: 48rpx !important;
+  height: 48rpx !important;
+  min-width: 48rpx !important;
+  min-height: 48rpx !important;
+  max-width: 48rpx !important;
+  max-height: 48rpx !important;
+  border-radius: 50% !important;
+  display: inline-block !important;
+}
+
+/* 帖子容器样式 */
+.weapp-thread {
+  display: flex !important;
+  flex-direction: column !important;
+  padding: 20rpx !important;
+  margin-bottom: 20rpx !important;
+  background-color: #fff !important;
+  border: 1px solid #eee !important;
+  width: 100% !important;
+}
+
+/* 帖子信息区域样式 */
+.weapp-info {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  margin-bottom: 10rpx !important;
+}
+
+/* 头像样式 */
+.weapp-avatar {
+  width: 60rpx !important;
+  height: 60rpx !important;
+  border-radius: 50% !important;
+  margin-right: 20rpx !important;
+  flex-shrink: 0 !important;
+}
+
+/* 中间内容区域样式 */
+.weapp-middle {
+  flex: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+}
+
+/* 作者名称样式 */
+.weapp-author {
+  font-size: 28rpx !important;
+  font-weight: bold !important;
+  color: #333 !important;
+  margin-bottom: 4rpx !important;
+}
+
+/* 回复数量样式 */
+.weapp-replies {
+  font-size: 24rpx !important;
+  color: #999 !important;
+  display: flex !important;
+  flex-direction: row !important;
+}
+
+/* 标题样式 */
+.weapp-title {
+  font-size: 30rpx !important;
+  color: #333 !important;
+  margin-top: 10rpx !important;
+  line-height: 1.5 !important;
+}
+
+/* 节点标签样式 */
+.weapp-node {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  flex-shrink: 0 !important;
+  margin-left: 10rpx !important;
+}
+
+/* 标签样式 */
+.weapp-tag {
+  font-size: 22rpx !important;
+  padding: 2rpx 10rpx !important;
+  border-radius: 4rpx !important;
+  background-color: #f2f2f2 !important;
+  color: #666 !important;
+}
+
+.weapp-avatar {
+  width: 48rpx !important;
+  height: 48rpx !important;
+  border-radius: 50% !important;
+  margin-right: 12rpx !important;
+}
+
+.weapp-middle {
+  flex: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  margin-right: 12rpx !important;
+}
+
+.weapp-author {
+  font-size: 28rpx !important;
+  color: #333 !important;
+  margin-bottom: 4rpx !important;
+}
+
+.weapp-replies {
+  font-size: 24rpx !important;
+  color: #999 !important;
+  display: flex !important;
+}
+
+.weapp-text {
+  display: inline-block !important;
+}
+
+.weapp-title {
+  font-size: 30rpx !important;
+  color: #333 !important;
+  margin-top: 10rpx !important;
+  line-height: 1.4 !important;
+}
+
+.weapp-node {
+  display: flex !important;
+  align-items: center !important;
+  flex-shrink: 0 !important;
+}
+
+.weapp-tag {
+  padding: 4rpx 8rpx !important;
+  border-radius: 4rpx !important;
+  font-size: 22rpx !important;
+  color: #fff !important;
+  background-color: #999 !important;
+}
+
+/* 微信小程序帖子布局修复 */
+.weapp-thread {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 100% !important;
+}
+
+.weapp-info {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+}
+
+.weapp-avatar {
+  width: 48rpx !important;
+  height: 48rpx !important;
+  border-radius: 50% !important;
+  margin-right: 12rpx !important;
+}
+
+.weapp-middle {
+  flex: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  margin-right: 12rpx !important;
+}
+
+.weapp-author {
+  font-size: 28rpx !important;
+  color: #333 !important;
+  margin-bottom: 4rpx !important;
+}
+
+.weapp-replies {
+  font-size: 24rpx !important;
+  color: #999 !important;
+  display: flex !important;
+}
+
+.weapp-text {
+  display: inline-block !important;
+}
+
+.weapp-title {
+  font-size: 30rpx !important;
+  color: #333 !important;
+  margin-top: 10rpx !important;
+  line-height: 1.4 !important;
+}
+
+.weapp-node {
+  display: flex !important;
+  align-items: center !important;
+}
+  min-height: 48rpx !important;
+  max-width: 48rpx !important;
+  max-height: 48rpx !important;
+  border-radius: 50% !important;
+  display: inline-block !important;
+}

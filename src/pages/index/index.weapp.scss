@@ -1,0 +1,66 @@
+/* 微信小程序专用样式覆盖 */
+.index {
+  /* 微信小程序不支持vh单位，使用100% */
+  min-height: 100%;
+  
+  /* 微信小程序渐变兼容性 */
+  background: #667eea;
+  
+  /* 移除微信小程序不支持的样式 */
+  .page-header {
+    text-shadow: none;
+    
+    .page-title {
+      text-shadow: none;
+      font-weight: 600; /* 微信小程序不支持bold */
+    }
+  }
+}
+
+/* 线程列表微信小程序优化 */
+.thread-list {
+  /* 微信小程序不支持vh单位 */
+  min-height: 400px;
+  
+  /* 微信小程序不支持某些阴影效果 */
+  box-shadow: none;
+  border: 1px solid #f0f0f0;
+}
+
+/* 线程卡片微信小程序优化 */
+.thread {
+  /* 微信小程序不支持某些CSS特性 */
+  border-radius: 8px; /* 简化圆角 */
+  /* 确保是长条型而不是正方形 */
+  min-height: 120rpx !important;
+  height: 120rpx !important;
+  max-height: 140rpx !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  padding: 16rpx 20rpx !important;
+  box-sizing: border-box !important;
+  
+  .avatar {
+    /* 微信小程序图片样式优化 */
+    border-radius: 50%;
+    border: none;
+    box-shadow: none;
+  }
+  
+  .title {
+    /* 微信小程序文本样式优化 */
+    font-weight: 500; /* 简化字重 */
+    line-height: 1.4;
+  }
+}
+
+/* 微信小程序加载状态优化 */
+.loading {
+  padding: 40px 20px;
+  
+  .loading-spinner {
+    /* 简化加载动画 */
+    color: #667eea;
+  }
+}

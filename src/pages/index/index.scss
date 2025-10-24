@@ -1,0 +1,117 @@
+/* 论坛首页样式 - 微信小程序优化版 */
+.index {
+  min-height: 100vh;
+  /* 微信小程序渐变背景兼容性处理 */
+  background: #667eea;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20rpx 0;
+  
+  /* 微信小程序不支持某些CSS特性，降级处理 */
+  .page-header {
+    background: transparent !important;
+  }
+  
+  /* 微信小程序安全区域适配 */
+  padding-top: constant(safe-area-inset-top);
+  padding-top: env(safe-area-inset-top);
+}
+
+/* 页面标题 */
+.page-header {
+  text-align: center;
+  padding: 30rpx 20rpx;
+  color: white;
+  background: transparent;
+  
+  .page-title {
+    font-size: 32rpx;
+    font-weight: bold;
+    margin-bottom: 10rpx;
+    text-shadow: 0 2rpx 4rpx rgba(0,0,0,0.3);
+    /* 微信小程序字体兼容性 */
+    font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', SimSun, sans-serif;
+  }
+  
+  .page-subtitle {
+    font-size: 16rpx;
+    opacity: 0.9;
+  }
+}
+
+/* 线程列表容器 */
+.thread-list {
+  background: white;
+  border-radius: 20rpx 20rpx 0 0;
+  margin-top: 20rpx;
+  padding: 20rpx;
+  min-height: 60vh;
+  /* 微信小程序不支持box-shadow，使用border代替 */
+  border-top: 1rpx solid #f0f0f0;
+}
+
+/* 列表标题 */
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10rpx 20rpx;
+  border-bottom: 2rpx solid #f5f5f5;
+  margin-bottom: 20rpx;
+  
+  .list-title {
+    font-size: 20rpx;
+    font-weight: 600;
+    color: #333;
+  }
+  
+  .list-count {
+    font-size: 14rpx;
+    color: #666;
+    background: #f8f9fa;
+    padding: 4rpx 12rpx;
+    border-radius: 20rpx;
+  }
+}
+
+/* 空数据提示 */
+.empty-state {
+  text-align: center;
+  padding: 60rpx 20rpx;
+  color: #666;
+  
+  .empty-icon {
+    font-size: 48rpx;
+    margin-bottom: 16rpx;
+    opacity: 0.5;
+  }
+  
+  .empty-text {
+    font-size: 16rpx;
+    margin-bottom: 8rpx;
+  }
+  
+  .empty-hint {
+    font-size: 14rpx;
+    color: #999;
+  }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .index {
+    padding: 10rpx 0;
+  }
+  
+  .page-header {
+    padding: 20rpx 15rpx;
+    
+    .page-title {
+      font-size: 24rpx;
+    }
+  }
+  
+  .thread-list {
+    padding: 15rpx;
+    border-radius: 15rpx 15rpx 0 0;
+  }
+}
